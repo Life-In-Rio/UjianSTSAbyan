@@ -123,7 +123,7 @@ class _PageStsState extends State<PageSts> {
                           Center(
                             child: Image.network(
                               item['thumbnail'],
-                              height: 230,
+                              height: 210,
                               fit: BoxFit.cover,
                             ),
                           ),
